@@ -215,6 +215,14 @@
       #OSUSeminar2026 .card-body { padding: 24px 18px; }
 
       /* Published-paper card shares the same system overview figure: let it fill the column */
+      /* Defense photo is a 4:3 group picture: let it fill the column */
+      #FatemehDefense2026 .card-header img {
+        max-height: none;
+        width: 100%;
+        height: auto;
+      }
+      #FatemehDefense2026 .card-header { padding: 10px; }
+      #FatemehDefense2026 .card-body { padding: 24px 18px; }
       #SWAPOperPublished2026 .card-header img {
         max-height: none;
         width: 100%;
@@ -572,6 +580,50 @@
     </div>
 
     <br>
+
+	<div id="FatemehDefense2026">
+      <div class="container">
+        <div class="card">
+          <div class="row">
+            <div class="col-lg-5 d-flex align-items-center">
+              <div class="card-header">
+                <img class="card-img-bottom" src="img/Fatemeh_Farajzadeh_PhD_Defense_2026.jpg" alt="Fatemeh Farajzadeh with her dissertation committee after her defense, with one member joining on the screen behind the group" width="1600" height="1200" />
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <span class="card-accent-strong">Congratulations to Our Newest PhD:</span><b> Dr. Fatemeh Farajzadeh</b>
+                </h5>
+
+                <h6 class="card-subtitle text-muted">
+                  November 30, 2026
+                </h6>
+                <br />
+
+                <p class="card-text" align="justify">
+                  <a href="https://www.linkedin.com/in/fatemehfrj" target="_blank">Fatemeh Farajzadeh</a> has successfully defended her PhD dissertation in Data Science at Worcester Polytechnic Institute.
+                  Her dissertation, <i>Data-Driven Analytics for Humanitarian Crises</i>, brings together mathematical optimization, machine learning, and empirical research to improve humanitarian operations, with chapters on refugee matching, performance analysis of community-based support teams, and proactive resource planning during humanitarian crises.
+                  Her work on RUTH (Refugees Uniting Through HIAS), the platform that matches Ukrainian refugees with US sponsors, is one example of that research reaching practice.
+                </p>
+                <p class="card-text" align="justify">
+                  Fatemeh is one of the bravest and most determined people I know. She has overcome significant challenges on her academic path while keeping a deep commitment to using her considerable talents to improve the lives of others.
+                </p>
+                <p class="card-text" align="justify">
+                  Many thanks to her dissertation committee, <a href="https://www.wpi.edu/people/faculty/fmurai" target="_blank">Fabricio Murai</a>, <a href="https://www.wpi.edu/people/faculty/sstanlick" target="_blank">Sarah Stanlick</a>, and <a href="https://pure.qub.ac.uk/en/persons/charles-vincent" target="_blank">V. Charles</a>, for their time and care.
+                  I am proud of Fatemeh as a researcher and as a person, and I look forward to seeing her begin her faculty career. Advising her has been a privilege.
+                </p>
+
+                <a href="https://www.linkedin.com/in/fatemehfrj" target="_blank" class="btn btn-primary">Fatemeh on LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <br>
+
 
 	<div id="SWAPOperPublished2026">
       <div class="container">
@@ -4226,7 +4278,7 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
           card.dataset.year = year;
           // Alternate the figure side down the list. The parity flips whenever a card is added at
           // the top, so that every card already published keeps the side it is on.
-          if (i % 2 === 1) card.classList.add('card-mirror');
+          if (i % 2 === 0) card.classList.add('card-mirror');
           cards.push(card);
         });
 
