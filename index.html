@@ -272,9 +272,17 @@
         grid-template-columns: auto auto;
         justify-content: space-between;
         gap: 0.3rem 1rem;
-        margin: 1.4rem 0 1.5rem;
+        margin: 0;
       }
       .profile-links a { white-space: nowrap; }
+      /* Hairlines above and below the links, about 82% of the card's width at every screen size */
+      .profile-rule {
+        width: calc(82% + 34px);
+        margin: 1.1rem auto 0.85rem;
+        border: 0;
+        border-top: 1px solid #dedede;
+      }
+      .profile-links + .profile-rule { margin: 0.85rem auto 1.25rem; }
       .profile-links i { margin-right: 0.3em; }
       .profile-logos {
         display: flex;
@@ -493,12 +501,14 @@
                 </p>
               <div style="clear:both;"></div>
 
+              <hr class="profile-rule" />
               <div class="profile-links">
                 <a href="mailto:trappa@rpi.edu"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i>trappa@rpi.edu</a>
                 <a href="https://www.linkedin.com/in/andytrapp" target="_blank"><i class="fab fa-linkedin fa-fw" aria-hidden="true"></i>LinkedIn</a>
                 <a href="https://scholar.google.com/citations?user=ZASbboYAAAAJ&hl=en&oi=ao" target="_blank"><i class="fab fa-google fa-fw" aria-hidden="true"></i>Google Scholar</a>
                 <a href="cv.pdf" target="_blank"><i class="fas fa-file-alt fa-fw" aria-hidden="true"></i>CV</a>
               </div>
+              <hr class="profile-rule" />
 
               <div class="profile-logos">
                 <a href="https://oasisimpact.org" target="_blank" title="OASIS: Optimization and Analytics for Systemic Impact in Society">
