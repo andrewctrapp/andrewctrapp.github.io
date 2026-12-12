@@ -266,6 +266,26 @@
         letter-spacing: 0.02em;
         margin-bottom: 12px;
       }
+      /* === Profile card: links in two balanced rows, OASIS and RPI logos paired along the bottom === */
+      .profile-links {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: space-between;
+        gap: 0.3rem 1rem;
+        margin: 1.4rem 0 1.5rem;
+      }
+      .profile-links a { white-space: nowrap; }
+      .profile-links i { margin-right: 0.3em; }
+      .profile-logos {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 1rem;
+      }
+      .profile-logos a { display: block; line-height: 0; min-width: 0; }
+      .profile-logos img { max-width: 100%; }
+      .profile-logos .logo-oasis { width: 145px; }  /* about 80px tall */
+      .profile-logos .logo-rpi { width: 110px; }    /* about 66px tall, so the two wordmarks read as peers */
       /* === Modernized red accent (replaces deprecated <font color="red">) === */
       .card-accent {
         color: #dc2626;
@@ -457,7 +477,7 @@
               <div class="card-header">
                 <h5><strong>Professor &middot; Founder &amp; Director,&nbsp;OASIS</strong></h5>
               </div>
-                <div class="card-body" style="position:relative;">
+                <div class="card-body">
                 <p class="affiliation">
                   <i>Frank and Lillian Gilbreth Endowed Chair</i>
                   <br>
@@ -473,53 +493,21 @@
                 </p>
               <div style="clear:both;"></div>
 
-              <div>
-                <a href="mailto:trappa@rpi.edu"><i class="fas fa-envelope"></i></a>
-                <a href="mailto:trappa@rpi.edu">trappa@rpi.edu</a>
+              <div class="profile-links">
+                <a href="mailto:trappa@rpi.edu"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i>trappa@rpi.edu</a>
+                <a href="https://www.linkedin.com/in/andytrapp" target="_blank"><i class="fab fa-linkedin fa-fw" aria-hidden="true"></i>LinkedIn</a>
+                <a href="https://scholar.google.com/citations?user=ZASbboYAAAAJ&hl=en&oi=ao" target="_blank"><i class="fab fa-google fa-fw" aria-hidden="true"></i>Google Scholar</a>
+                <a href="cv.pdf" target="_blank"><i class="fas fa-file-alt fa-fw" aria-hidden="true"></i>CV</a>
               </div>
-              <div class="linkedin">
-                <a
-                  href="https://www.linkedin.com/in/andytrapp"
-                  ,
-                  target="_blank"
-                >
-                  <i class="fab fa-linkedin"></i>
+
+              <div class="profile-logos">
+                <a href="https://oasisimpact.org" target="_blank" title="OASIS: Optimization and Analytics for Systemic Impact in Society">
+                  <img src="img/OASIS_logo.png" class="logo-oasis" alt="OASIS" width="804" height="443" />
                 </a>
-                <a
-                  href="https://www.linkedin.com/in/andytrapp"
-                  ,
-                  target="_blank"
-                  >LinkedIn</a
-                >
-              </div>
-              <div class="google">
-                <a
-                  href="https://scholar.google.com/citations?user=ZASbboYAAAAJ&hl=en&oi=ao"
-                  ,
-                  target="_blank"
-                >
-                  <i class="fab fa-google"></i>
+                <a href="https://www.rpi.edu" target="_blank" title="Rensselaer Polytechnic Institute">
+                  <img src="img/RPI_Logo_Red_on_White_With_Bar.png" class="logo-rpi" alt="Rensselaer Polytechnic Institute" width="284" height="170" />
                 </a>
-                <a
-                  href="https://scholar.google.com/citations?user=ZASbboYAAAAJ&hl=en&oi=ao"
-                  ,
-                  target="_blank"
-                  >Google Scholar</a
-                >
               </div>
-              <div class="cv">
-                <a href="cv.pdf" download, target="_blank">
-                  <i class="fas fa-file-alt"></i>
-                </a>
-                <a href="cv.pdf" download, target="_blank"
-                  >CV</a
-                >
-              </div>
-              <a href="https://www.rpi.edu" target="_blank" title="Rensselaer Polytechnic Institute"
-                 style="position:absolute;bottom:14px;right:14px;display:block;line-height:0;">
-                <img src="img/RPI_Logo_Red_on_White_With_Bar.png" alt="Rensselaer Polytechnic Institute"
-                     style="max-height:78px;max-width:165px;width:auto;height:auto;opacity:0.95;" width="284" height="170" />
-              </a>
             </div>
             </div>
           </div>
