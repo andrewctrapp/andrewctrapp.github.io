@@ -214,7 +214,6 @@
       #OSUSeminar2026 .card-header { padding: 10px; }
       #OSUSeminar2026 .card-body { padding: 24px 18px; }
 
-      /* Published-paper card shares the same system overview figure: let it fill the column */
       /* Defense photo is a 4:3 group picture: let it fill the column */
       #FatemehDefense2026 .card-header img {
         max-height: none;
@@ -223,6 +222,16 @@
       }
       #FatemehDefense2026 .card-header { padding: 10px; }
       #FatemehDefense2026 .card-body { padding: 24px 18px; }
+      /* Rutgers seminar photo is a 4:3 group picture: let it fill the column */
+      #RutgersSeminar2026 .card-header img {
+        max-height: none;
+        width: 100%;
+        height: auto;
+      }
+      #RutgersSeminar2026 .card-header { padding: 10px; }
+      #RutgersSeminar2026 .card-body { padding: 24px 18px; }
+
+      /* Published-paper card shares the same system overview figure: let it fill the column */
       #SWAPOperPublished2026 .card-header img {
         max-height: none;
         width: 100%;
@@ -604,7 +613,7 @@
                 <p class="card-text" align="justify">
                   <a href="https://www.linkedin.com/in/fatemehfrj" target="_blank">Fatemeh Farajzadeh</a> has successfully defended her PhD dissertation in Data Science at Worcester Polytechnic Institute.
                   Her dissertation, <i>Data-Driven Analytics for Humanitarian Crises</i>, brings together mathematical optimization, machine learning, and empirical research to improve humanitarian operations, with chapters on refugee matching, performance analysis of community-based support teams, and proactive resource planning during humanitarian crises.
-                  Her work on <a href="https://dl.acm.org/doi/10.1145/3617694.3623240" target="_blank">RUTH</a> (Refugees Uniting Through <a href="https://hias.org/news/how-innovative-algorithm-helps-ukrainian-refugees-find-new-homes" target="_blank">HIAS</a>), the platform that matches Ukrainian refugees with US sponsors, is a terrific example of that research reaching practice, helping resettle over 100 Ukrainian humanitarian parolees.
+                  Her work on <a href="https://dl.acm.org/doi/10.1145/3617694.3623240" target="_blank">RUTH</a> (Refugees Uniting Through <a href="https://hias.org/news/how-innovative-algorithm-helps-ukrainian-refugees-find-new-homes" target="_blank">HIAS</a>), the platform that matches refugees with US sponsors, is a terrific example of that research reaching practice, helping resettle over 100 Ukrainian humanitarian parolees.
                 </p>
                 <p class="card-text" align="justify">
                   Fatemeh is one of the bravest and most determined people I know. She has overcome significant challenges on her academic path while keeping a deep commitment to using her considerable talents to improve the lives of others.
@@ -615,6 +624,47 @@
                 </p>
 
                 <a href="https://www.linkedin.com/in/fatemehfrj" target="_blank" class="btn btn-primary">Fatemeh on LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <br>
+
+
+	<div id="RutgersSeminar2026">
+      <div class="container">
+        <div class="card">
+          <div class="row">
+            <div class="col-lg-6 d-flex align-items-center">
+              <div class="card-header">
+                <img class="card-img-bottom" src="img/Rutgers_INFORMS_Student_Chapter_2026.jpg" alt="Andrew Trapp and Weixiao Huang with students of the INFORMS Rutgers Student Chapter" width="1280" height="960" />
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <span class="card-accent-strong">Seminar at <i>Rutgers University</i></span><br>
+                  <b>From Sealed Bids to Vehicle Routes: Integer Optimization for Resource Sharing and Delivery</b>
+                </h5>
+
+                <h6 class="card-subtitle text-muted">
+                  November 18, 2026
+                </h6>
+                <br />
+
+                <p class="card-text" align="justify">
+                  Many thanks to the <a href="https://ise.rutgers.edu" target="_blank">Department of Industrial and Systems Engineering</a> at <a href="https://www.rutgers.edu" target="_blank">Rutgers University</a> for the invitation to speak.
+                  In <a href="platforms-and-software.htm#swap">SWAP</a> (Sharing With A Purpose), nonprofit <i>haves</i> and <i>needs</i> accumulate until enough of the market is visible, then clear as multilateral exchanges through sealed bids and integer optimization.
+                  SWAP-and-Route then plans the vehicle routes that carry out those exchanges.
+                  <a href="https://www.linkedin.com/in/weixiao-olivia-huang-66a878128/" target="_blank">Weixiao Huang</a> led the SWAP research, and SWAP-and-Route is joint work with <a href="https://www.linkedin.com/in/ozgekoc" target="_blank">&Ouml;zge Ayg&uuml;l</a>, <a href="https://oasisimpact.org/people" target="_blank">Yasutora Ito</a>, and <a href="https://faculty.rpi.edu/jennifer-pazour" target="_blank">Jennifer Pazour</a>.
+                </p>
+                <p class="card-text" align="justify">
+                  A particular highlight was meeting with the excellent students of the INFORMS Rutgers Student Chapter.
+                  The visit was also a first: Weixiao, my former PhD student and current postdoc, joined me for the talk, lunch, and time with Rutgers PhD students.
+                </p>
               </div>
             </div>
           </div>
@@ -4276,9 +4326,9 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
           var m = sub.textContent.match(/\b(20\d{2})\b/);
           var year = m ? parseInt(m[1], 10) : 0;
           card.dataset.year = year;
-          // Alternate the figure side down the list. The parity flips whenever a card is added at
-          // the top, so that every card already published keeps the side it is on.
-          if (i % 2 === 0) card.classList.add('card-mirror');
+          // Alternate the figure side down the list. A new card shifts every card below it by one,
+          // so the parity flips with each addition and the older cards keep their sides.
+          if (i % 2 === 1) card.classList.add('card-mirror');
           cards.push(card);
         });
 
